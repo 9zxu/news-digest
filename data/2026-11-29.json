@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-29",
+  "generated": "2026-11-29T11:08:59+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "民眾黨逾30席議員 6議會成立黨團獲落地深耕機會",
+          "link": "https://www.cna.com.tw/news/aipl/202611280236.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "2026九合一選舉今天投開票，民眾黨晚間宣布在全台斬獲逾30席議員席次、可在6個議會成立黨團。面對比目標還要好的成果，黨內人士認為沒有樂觀本錢，但已獲得落地生根、深耕茁壯機會。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "source": "Hacker News · 926 points",
+          "score": 926,
+          "summary": ""
+        },
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "source": "Hacker News 熱門 · 1160 points",
+          "score": 1160,
+          "summary": "Audible removed the direct audiobook download option from its US website. Its help now names Cloud Player streaming and the Windows app AudibleSync."
+        },
+        {
+          "title": "Mixture-of-Loops Transformer",
+          "link": "https://www.alphaxiv.org/abs/2611.34923",
+          "source": "alphaXiv · 189 likes",
+          "score": 189,
+          "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism conne…"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 926,
+    "Hacker News 熱門": 1160,
+    "alphaXiv": 189,
+    "Hugging Face Papers": 135,
+    "GitHub Trending": 395
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "民眾黨逾30席議員　6議會成立黨團獲落地深耕機會",
+      "何欣純啟動謝票車掃　上任後盤點財政兌現普發現金",
+      "美學者：台灣選舉結果凸顯民主健全　華府關注國民黨2028布局",
+      "新竹關西清晨探8.1度　吳德榮：未來一週晴朗溫差大"
+    ],
+    "公視": [
+      "北市蔣萬安勝出謝白營相助 沈伯洋認敗選「檢討我就好」",
+      "九合一大選／民進黨奪10縣市收復台中 國民黨守台北等11席首長",
+      "選舉不只在新聞裡，也在你的生活裡｜2026九合一大選"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 1,
+    "公民參與": 6,
+    "重大災難與事故": 2
+  },
+  "tracking": [
+    {
+      "topic": "公民參與",
+      "title": "阿爾巴尼亞反政府示威釀衝突 35人受傷",
+      "link": "https://www.cna.com.tw/news/aopl/202611290016.aspx",
+      "source": "中央社 國際"
+    },
+    {
+      "topic": "重大災難與事故",
+      "title": "How a football team rebuilt after 19 players died in plane crash",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
+    }
+  ],
+  "failures": [
+    "中選會行事曆"
+  ]
+}
