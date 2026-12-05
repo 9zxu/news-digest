@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-05",
+  "generated": "2026-12-05T11:43:38+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "黃仁勳稱主動向黃樂示好 坦言對方有機會接觸含輝達資訊手機電腦",
+          "link": "https://www.cna.com.tw/news/aopl/202612050045.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "美國媒體報導，輝達執行長黃仁勳在國會作證時，坦承是他主動向黃樂示好；他並承認2024年在上海時，黃樂有機會在未受監控的情況下，接觸存有輝達非公開資訊的手機與電腦。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+        },
+        {
+          "title": "The M + C + KD + L coalition forms a minority government led by incumbent prime minister Ulf Kristersson following the Swedish general election.",
+          "link": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "link": "https://an.dywa.ng/ecc.html",
+          "source": "Hacker News · 804 points",
+          "score": 804,
+          "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galacti…"
+        },
+        {
+          "title": "Rex is now available to everyone",
+          "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "source": "Hacker News 熱門 · 1072 points",
+          "score": 1072,
+          "summary": "We're opening Rex up to everyone and removing the waitlist. No invite or account needed."
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 804,
+    "Hacker News 熱門": 1072,
+    "alphaXiv": 107,
+    "Hugging Face Papers": 215,
+    "GitHub Trending": 49
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "黃仁勳稱主動向黃樂示好　坦言對方有機會接觸含輝達資訊手機電腦",
+      "盤中零股新制7日上路　提前上午8時30分委託、9時開盤",
+      "中央社聲明：秉持新聞專業，拒絕無據指控與抹黑",
+      "台鐵新市站電車線脫落　台南善化至永康間雙線暫時不通"
+    ],
+    "公視": [
+      "美國會猛攻晶片外流、婚外情細節 黃仁勳聽證會應答重點一次看",
+      "助中小微企業數位與淨零轉型 政府每年將挹注250億",
+      "伊拉克宗教法典上路逾一年 童婚風險引憂慮"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 1,
+    "公民參與": 2,
+    "兩岸政治": 3,
+    "奧運": 1
+  },
+  "tracking": [
+    {
+      "topic": "兩岸政治",
+      "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
+      "link": "https://www.cna.com.tw/news/aipl/202612050032.aspx",
+      "source": "中央社 政治"
+    }
+  ],
+  "failures": [
+    "中選會行事曆"
+  ]
+}
