@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-06",
+  "generated": "2026-12-06T11:22:32+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "美股延長交易7日上路 對台股、台灣投資人影響為何？重點一次看",
+          "link": "https://www.cna.com.tw/news/afe/202612060018.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "美股交易時間將迎來近百年最大變革，包括那斯達克（NASDAQ），以及紐約證交所旗下全電子證券交易所NYSE Arca將延長交易時間，進入每日23小時、每週交易5天的近全天候交易模式，新制將於美東時間12月6日晚間9時（台北時間12月7日上午10時）正式上路。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+        },
+        {
+          "title": "Following the Swedish general election, the M + C + KD + L coalition forms a minority government led by incumbent prime minister Ulf Kristersson.",
+          "link": "https://en.wikipedia.org/wiki/2026_Swedish_general_election",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Hacker News · 948 points",
+          "score": 948,
+          "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+        },
+        {
+          "title": "Your Attention Costs $100k",
+          "link": "https://tornikeo.com/your-attention-costs-100k/",
+          "source": "Hacker News 熱門 · 1069 points",
+          "score": 1069,
+          "summary": "How AI startups buy viral launches on X through agencies like Doomers AI, with screenshots of the launches, Hacker News threads, and published pricing."
+        },
+        {
+          "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+          "link": "https://www.alphaxiv.org/abs/2612.03329",
+          "source": "alphaXiv · 163 likes",
+          "score": 163,
+          "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet…"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 948,
+    "Hacker News 熱門": 1069,
+    "alphaXiv": 163,
+    "Hugging Face Papers": 272,
+    "GitHub Trending": 499
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "美股延長交易7日上路　對台股、台灣投資人影響為何？重點一次看",
+      "美10月通膨創3年新高　市場預期聯準會下週將重啟升息",
+      "中央社聲明：秉持新聞專業，拒絕無據指控與抹黑",
+      "美學者分析：川普卸任前　台積電投資不會減少美對台灣半導體依賴"
+    ],
+    "公視": [
+      "含普發兩萬任內共11次不副署 卓揆：擋下逾1兆違憲支出",
+      "台積電亞利桑納五期晶圓廠動土 美總統川普親自出席",
+      "規劃自駕巴士串聯桃機至淡水 交通部目標2027年提建置方案"
+    ]
+  },
+  "watch_hits": {
+    "公民參與": 1,
+    "兩岸政治": 4,
+    "重大災難與事故": 1
+  },
+  "tracking": [
+    {
+      "topic": "兩岸政治",
+      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
+    }
+  ],
+  "failures": [
+    "中選會行事曆"
+  ]
+}
