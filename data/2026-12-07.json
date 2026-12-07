@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-07",
+  "generated": "2026-12-07T11:41:31+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "成功市場電梯如期拆除 台北市府否認風水說法",
+          "link": "https://www.cna.com.tw/news/aloc/202612070047.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "台北市成功市場改建電梯拆除爭議，攤商和地方居民意見相左，今天仍如期動工。台北市市場處長黃宏光表示，為免8公尺雙向道路釀增人車交織危險性，經評估結論仍是如期拆除，否認和「風水」有關。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+        },
+        {
+          "title": "Riots in Western New Guinea after a pro-independence protester is killed by a mob in Kendari leave 62 people dead.",
+          "link": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "LLM UI smells and how to avoid them",
+          "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "Hacker News · 806 points",
+          "score": 806,
+          "summary": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets."
+        },
+        {
+          "title": "Niko1221/Strata",
+          "link": "https://github.com/Niko1221/Strata",
+          "source": "GitHub Trending · 1,170 stars today",
+          "score": 1170,
+          "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 806,
+    "Hacker News 熱門": 820,
+    "alphaXiv": 112,
+    "GitHub Trending": 1170
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "成功市場電梯如期拆除　台北市府否認風水說法",
+      "雲林縣長選票重新計票　逾35萬張選票逐張確認",
+      "中央社聲明：秉持新聞專業，拒絕無據指控與抹黑",
+      "傳美司法部正調查黃樂　釐清是否違反外國代理人法"
+    ],
+    "公視": [
+      "台中26歲駕駛衝撞路旁6機車 警方確認無毒駕、酒駕",
+      "國道拖吊費30年首調漲 2027年元旦起漲10%至20%",
+      "艾森科特宣告組閣成功 以色列國會1週內舉行信任投票"
+    ]
+  },
+  "watch_hits": {
+    "公民參與": 2,
+    "兩岸政治": 2,
+    "重大災難與事故": 1,
+    "疫情與公共衛生": 1,
+    "奧運": 1
+  },
+  "tracking": [],
+  "failures": [
+    "中選會行事曆"
+  ]
+}
