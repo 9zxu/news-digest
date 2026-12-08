@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-08",
+  "generated": "2026-12-08T15:48:48+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "卓榮泰：未來若核二、三安全檢查確定可運轉 再調整能源配比",
+          "link": "https://www.cna.com.tw/news/aipl/202612080139.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "全國性公投第22案「廢除非核家園」通過，民眾黨立委劉書彬今天關切政府後續規劃與供電預估。行政院長卓榮泰說，目前到2035年的能源預估，確實沒有考慮核能和新式核能；若核二、核三自主安全檢查進一步確定運轉可行性與時程，或新式核能可以商轉，屆時可將新情境納入能源配比分析。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Two years after Assad, optimism gives way to realism in Syria",
+          "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
+        },
+        {
+          "title": "The parliament of Papua New Guinea rejects the 2019 independence referendum of Bougainville.",
+          "link": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "link": "https://twitter.com/game00dev/status/2129709935953076495",
+          "source": "Hacker News · 585 points",
+          "score": 585,
+          "summary": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane. $ANT 🤯"
+        },
+        {
+          "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+          "link": "https://www.alphaxiv.org/abs/2612.06223",
+          "source": "alphaXiv · 222 likes",
+          "score": 222,
+          "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest d…"
+        },
+        {
+          "title": "RinDig/icm-architect",
+          "link": "https://github.com/RinDig/icm-architect",
+          "source": "GitHub Trending · 1,293 stars today",
+          "score": 1293,
+          "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 585,
+    "Hacker News 熱門": 901,
+    "alphaXiv": 222,
+    "GitHub Trending": 1293
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "卓榮泰：未來若核二、三安全檢查確定可運轉　再調整能源配比",
+      "輝達收購邁倫科技牽出對中秘密協議　美國安疑慮升高",
+      "中央社聲明：秉持新聞專業，拒絕無據指控與抹黑",
+      "美封堵東南亞走私路線　金融時報：中國改道歐洲轉運AI晶片"
+    ],
+    "公視": [
+      "11度不副署遭翁曉玲告發瀆職 卓榮泰：違憲法案不能將錯就錯",
+      "北北基計程車明年4月起調漲 起跳價100元、夜間加成增至30元",
+      "特斯拉、SpaceX合併案破局 外媒：對企業估值談判無共識"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 1,
+    "公民參與": 1,
+    "兩岸政治": 1
+  },
+  "tracking": [],
+  "failures": [
+    "中選會行事曆"
+  ]
+}
