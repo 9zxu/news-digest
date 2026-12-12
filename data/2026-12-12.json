@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-12",
+  "generated": "2026-12-12T19:55:10+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "蕭副總統：受惠關稅優惠 美國訂單從他國轉回台灣",
+          "link": "https://www.cna.com.tw/news/aipl/202612120134.aspx",
+          "source": "中央社 政治",
+          "score": null,
+          "summary": "（中央社記者葉素萍台北12日電）副總統蕭美琴今天肯定行政院副院長鄭麗君率領團隊與美方進行貿易談判，為台灣爭取相對有利待遇。她指出，近期傳統產業及各領域受惠於台灣享有的關稅優惠，許多美國訂單已開始從其他國家轉回台灣，相信女性在國際事務中也能扮演重要角色。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "A number of people are dead and hundreds injured, local officials say."
+        },
+        {
+          "title": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.",
+          "link": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "source": "Hacker News · 2002 points",
+          "score": 2002,
+          "summary": ""
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source": "Hacker News 熱門 · 1502 points",
+          "score": 1502,
+          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        },
+        {
+          "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+          "link": "https://www.alphaxiv.org/abs/2612.12474",
+          "source": "alphaXiv · 230 likes",
+          "score": 230,
+          "summary": "Reconstructing and generating 3D worlds are critical problems in computer vision and AI that share the requirement of producing consistent views of a world. Yet the community has studied reconstructio…"
+        },
+        {
+          "title": "mksglu/context-mode",
+          "link": "https://github.com/mksglu/context-mode",
+          "source": "GitHub Trending · 1,273 stars today",
+          "score": 1273,
+          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin…"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 2002,
+    "Hacker News 熱門": 1502,
+    "alphaXiv": 230,
+    "Hugging Face Papers": 191,
+    "GitHub Trending": 1273
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "塞爾維亞炸藥廠爆炸案增至約700傷　救難人員通報數人喪生",
+      "中央社聲明：秉持新聞專業　拒絕無據指控與抹黑",
+      "13日高溫上看30度　北台灣14日轉濕涼低溫探16度"
+    ],
+    "公視": [
+      "雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟",
+      "三班護病比正式入法 醫學中心明年5月先實施",
+      "美威州清真寺槍擊案釀1死1傷 19歲嫌犯受傷送醫不治"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 2,
+    "颱風／颶風": 1,
+    "全球政治": 1,
+    "半導體與科技地緣政治": 1,
+    "重大災難與事故": 3,
+    "奧運": 1
+  },
+  "tracking": [
+    {
+      "topic": "重大災難與事故",
+      "title": "塞爾維亞炸藥廠爆炸案增至約700傷 救難人員通報數人喪生",
+      "link": "https://www.cna.com.tw/news/aopl/202612120153.aspx",
+      "source": "中央社 國際"
+    }
+  ],
+  "failures": [
+    "中選會行事曆"
+  ]
+}
