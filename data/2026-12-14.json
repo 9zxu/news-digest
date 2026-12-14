@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-14",
+  "generated": "2026-12-14T18:05:59+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "花蓮地院公布重新計票結果 游淑貞勝張峻238票",
+          "link": "https://www.cna.com.tw/news/aipl/202612140212.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "花蓮縣長選舉驗票歷經6個工作天，11日完成全部344個投開票所重新計票，經花蓮地院合議庭確認所有資料後，今天公布重新計票結果，張峻獲有效票6萬2548票，游淑貞獲有效票6萬2786票，以238票差距勝出。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
+        },
+        {
+          "title": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 13 people and injure more than 1,700 others.",
+          "link": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Young viewers are losing interest in AI-made content",
+          "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+          "source": "Hacker News · 506 points",
+          "score": 506,
+          "summary": "A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it's only gotten more pronounced over the past year."
+        },
+        {
+          "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+          "link": "https://www.alphaxiv.org/abs/2612.13385",
+          "source": "alphaXiv · 158 likes",
+          "score": 158,
+          "summary": "Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billion…"
+        },
+        {
+          "title": "DietrichGebert/ponytail",
+          "link": "https://github.com/DietrichGebert/ponytail",
+          "source": "GitHub Trending · 1,316 stars today",
+          "score": 1316,
+          "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 506,
+    "Hacker News 熱門": 655,
+    "alphaXiv": 158,
+    "GitHub Trending": 1316
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "花蓮地院公布重新計票結果　游淑貞勝張峻238票",
+      "AI晶片抵押融資達7.7兆元　專家警告景氣反轉恐釀風險",
+      "中央社聲明：秉持新聞專業　拒絕無據指控與抹黑",
+      "川習四會  分析指美國對台軍售可望分批進行"
+    ],
+    "公視": [
+      "桃園龍科三期擴建獲政院核准 國科會：依規劃供電無虞",
+      "花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤",
+      "教召明年起改1年1次、每次14天 國防部長顧立雄允研議補償機制"
+    ]
+  },
+  "watch_hits": {
+    "颱風／颶風": 1,
+    "公民參與": 1,
+    "全球政治": 4,
+    "兩岸政治": 1,
+    "重大災難與事故": 1,
+    "疫情與公共衛生": 1,
+    "奧運": 2
+  },
+  "tracking": [
+    {
+      "topic": "全球政治",
+      "title": "G20峰會邁阿密登場 川普將在自家俱樂部迎各國領袖",
+      "link": "https://www.cna.com.tw/news/aopl/202612140113.aspx",
+      "source": "中央社 國際"
+    }
+  ],
+  "failures": [
+    "中選會行事曆"
+  ]
+}
