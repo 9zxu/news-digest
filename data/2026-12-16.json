@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-16T00:08:31+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "17日水氣增全台轉雨 20日愈晚愈冷中部以北低溫探13度",
+          "link": "https://www.cna.com.tw/news/ahel/202612150251.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "氣象署表示，明天各地天氣相對穩定，白天舒適偏暖；17日水氣增多、全台有雨，基隆北海岸、宜蘭防較大雨勢；20日冷空氣南下愈晚愈冷，中部以北低溫下探至攝氏13度。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
+        },
+        {
+          "title": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.",
+          "link": "https://en.wikipedia.org/wiki/Raoni_Metuktire",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "source": "Hacker News · 795 points",
+          "score": 795,
+          "summary": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …"
+        },
+        {
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "source": "Hacker News 熱門 · 2281 points",
+          "score": 2281,
+          "summary": "时间: 2026-12-14"
+        },
+        {
+          "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+          "link": "https://www.alphaxiv.org/abs/2612.17333",
+          "source": "alphaXiv · 281 likes",
+          "score": 281,
+          "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI…"
+        },
+        {
+          "title": "BitterSecurity/Decepticon",
+          "link": "https://github.com/BitterSecurity/Decepticon",
+          "source": "GitHub Trending · 1,689 stars today",
+          "score": 1689,
+          "summary": "Autonomous Hacking Agent for Red Team"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 795,
+    "Hacker News 熱門": 2281,
+    "alphaXiv": 281,
+    "Hugging Face Papers": 118,
+    "GitHub Trending": 1689
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "17日水氣增全台轉雨　20日愈晚愈冷中部以北低溫探13度",
+      "韓研究報告：台灣晶片產業對GDP成長貢獻為韓國2.5倍",
+      "中信銀升級非約轉防詐措施　手機若無生物辨識可搖一搖驗證"
+    ],
+    "公視": [
+      "2027起教召改每年1召、每次14天 各項實施細節一次看",
+      "林宸佑涉共諜案更裁70萬交保 檢方再提抗告",
+      "G20聚焦關稅、AI風險 「川習四會」本週三登場"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 1,
+    "大地震": 1,
+    "公民參與": 1,
+    "全球政治": 2,
+    "奧運": 1
+  },
+  "tracking": [
+    {
+      "topic": "全球政治",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World"
+    }
+  ],
+  "failures": [
+    "中選會行事曆"
+  ]
+}
