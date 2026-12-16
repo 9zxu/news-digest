@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T00:08:31+08:00",
+  "generated": "2026-12-16T17:55:33+08:00",
   "alerts": [],
   "civic": [],
   "headlines": [
@@ -10,11 +10,11 @@
       "each": false,
       "articles": [
         {
-          "title": "17日水氣增全台轉雨 20日愈晚愈冷中部以北低溫探13度",
-          "link": "https://www.cna.com.tw/news/ahel/202612150251.aspx",
+          "title": "台日簽署經濟架構協議 深化雙邊經貿合作",
+          "link": "https://www.cna.com.tw/news/afe/202612160231.aspx",
           "source": "中央社",
           "score": null,
-          "summary": "氣象署表示，明天各地天氣相對穩定，白天舒適偏暖；17日水氣增多、全台有雨，基隆北海岸、宜蘭防較大雨勢；20日冷空氣南下愈晚愈冷，中部以北低溫下探至攝氏13度。"
+          "summary": "台日雙邊經貿合作取得新進展，台灣日本關係協會會長謝長廷與日本台灣交流協會會長隅修三，今天下午在東京簽署台日經濟架構協議（EFA），確立經濟韌性與創新、數位貿易等5大優先合作領域，並建立諮商機制，未來可透過簽署補充性協議，以類似「堆積木」的方式逐步充實台日經濟合作架構。"
         }
       ]
     },
@@ -24,11 +24,11 @@
       "each": true,
       "articles": [
         {
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
           "source": "BBC World",
           "score": null,
-          "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
+          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
         },
         {
           "title": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.",
@@ -47,40 +47,40 @@
         {
           "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-          "source": "Hacker News · 795 points",
-          "score": 795,
+          "source": "Hacker News · 920 points",
+          "score": 920,
           "summary": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …"
         },
         {
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "link": "https://api-docs.deepseek.com/zh-cn/updates/",
-          "source": "Hacker News 熱門 · 2281 points",
-          "score": 2281,
-          "summary": "时间: 2026-12-14"
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "link": "https://github.com/lostfnm/hotd0g",
+          "source": "Hacker News 熱門 · 2178 points",
+          "score": 2178,
+          "summary": "Contribute to lostfnm/hotd0g development by creating an account on GitHub."
         },
         {
           "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
           "link": "https://www.alphaxiv.org/abs/2612.17333",
-          "source": "alphaXiv · 281 likes",
-          "score": 281,
+          "source": "alphaXiv · 289 likes",
+          "score": 289,
           "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI…"
         },
         {
           "title": "BitterSecurity/Decepticon",
           "link": "https://github.com/BitterSecurity/Decepticon",
-          "source": "GitHub Trending · 1,689 stars today",
-          "score": 1689,
+          "source": "GitHub Trending · 1,685 stars today",
+          "score": 1685,
           "summary": "Autonomous Hacking Agent for Red Team"
         }
       ]
     }
   ],
   "scores": {
-    "Hacker News": 795,
-    "Hacker News 熱門": 2281,
-    "alphaXiv": 281,
+    "Hacker News": 920,
+    "Hacker News 熱門": 2178,
+    "alphaXiv": 289,
     "Hugging Face Papers": 118,
-    "GitHub Trending": 1689
+    "GitHub Trending": 1685
   },
   "hot": [
     {
@@ -98,32 +98,41 @@
   ],
   "front_pages": {
     "中央社": [
-      "17日水氣增全台轉雨　20日愈晚愈冷中部以北低溫探13度",
-      "韓研究報告：台灣晶片產業對GDP成長貢獻為韓國2.5倍",
-      "中信銀升級非約轉防詐措施　手機若無生物辨識可搖一搖驗證"
+      "台日簽署經濟架構協議　深化雙邊經貿合作",
+      "台灣水果外銷捷報　歐盟同意鳳梨釋迦鮮果輸入",
+      "前台大婦產科醫師鄭文芳涉性侵　二審改判5年6月",
+      "汪志冰涉詐領助理費1100萬元　士院裁准羈押禁見"
     ],
     "公視": [
-      "2027起教召改每年1召、每次14天 各項實施細節一次看",
-      "林宸佑涉共諜案更裁70萬交保 檢方再提抗告",
-      "G20聚焦關稅、AI風險 「川習四會」本週三登場"
+      "蔣萬安：兩岸軍機艦對峙減少 雙城和平對話共好會越多",
+      "涉詐助理費近2千萬 北市資深議員汪志冰遭聲押",
+      "台南發現40萬年前鹹水鱷化石 台大團隊有望改寫全球最古老紀錄"
     ]
   },
   "watch_hits": {
     "戰爭／衝突": 1,
-    "大地震": 1,
-    "公民參與": 1,
-    "全球政治": 2,
-    "奧運": 1
+    "公民參與": 2,
+    "全球政治": 5,
+    "兩岸政治": 1,
+    "重大災難與事故": 1,
+    "奧運": 3
   },
   "tracking": [
     {
+      "topic": "熱門",
+      "title": "汪志冰涉詐領助理費1100萬元 士院裁准羈押禁見",
+      "link": "https://www.cna.com.tw/news/asoc/202612160247.aspx",
+      "source": "中央社、公視"
+    },
+    {
       "topic": "全球政治",
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World"
+      "title": "The visually impaired 'climbing nerd' with new summit to scale",
+      "link": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
     }
   ],
   "failures": [
+    "中央氣象署",
     "中選會行事曆"
   ]
 }
