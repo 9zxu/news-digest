@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-17",
+  "generated": "2026-12-17T10:39:10+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "老農津貼補足至1萬、6大社福津貼等調增 28日起補發",
+          "link": "https://www.cna.com.tw/news/aipl/202612170039.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "立法院日前三讀通過115年度中央政府總預算追加預算案，攸關老農津貼、國民年金、6大社福津貼等調增金額，預計28日起陸續補發，其中老農津貼將補足為每月新台幣1萬元、國民年金給付也會補足差額至每月5000元至6715元，整體受益人數318萬人。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+        },
+        {
+          "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 South Korean martial law crisis.",
+          "link": "https://en.wikipedia.org/wiki/Cho_Hee-dae",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "I don't want your goddamn Claude output",
+          "link": "https://news.ycombinator.com/item?id=50927814",
+          "source": "Hacker News · 998 points",
+          "score": 998,
+          "summary": ""
+        },
+        {
+          "title": "The end of Anna's Archive",
+          "link": "https://annas-archive.gl/",
+          "source": "Hacker News 熱門 · 2438 points",
+          "score": 2438,
+          "summary": ""
+        },
+        {
+          "title": "The Top 100 AI Papers in 2026",
+          "link": "https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026",
+          "source": "alphaXiv · 563 likes",
+          "score": 563,
+          "summary": ""
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 998,
+    "Hacker News 熱門": 2438,
+    "alphaXiv": 563,
+    "Hugging Face Papers": 148,
+    "GitHub Trending": 620
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "老農津貼補足至1萬、6大社福津貼等調增　28日起補發",
+      "MLB藍鳥隊簽9國際球員含3台將　雷皓博簽約金1364萬居首",
+      "川普擴大AI監管合作　亞馬遜、微軟將簽署白宮協議",
+      "美國國會通過豪豬法案加速對台軍售流程　將送川普簽署"
+    ],
+    "公視": [
+      "中信金斥310億元併購安泰銀 「同股不同價」交易模式創首例",
+      "以軍砲彈擊中聯合國設施 釀12傷、2名維和人員死亡",
+      "台積電美國布局再添德州廠 擬導入2奈米或更先進製程"
+    ]
+  },
+  "watch_hits": {
+    "公民參與": 1,
+    "全球政治": 3,
+    "兩岸政治": 2,
+    "奧運": 2
+  },
+  "tracking": [
+    {
+      "topic": "全球政治",
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World"
+    }
+  ],
+  "failures": [
+    "中選會行事曆"
+  ]
+}
