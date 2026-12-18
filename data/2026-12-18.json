@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-18",
+  "generated": "2026-12-18T09:37:50+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "傳輝達海外伺服器「只租不賣」每小時先收5美元再分帳",
+          "link": "https://www.cna.com.tw/news/aopl/202612183004.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "彭博報導，輝達已向雲端業者提出新商業模式條款，海外伺服器「只租不賣」保留所有權，每小時營收先收約5美元（約新台幣165元），超出部分再依費率與業者拆帳。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+        },
+        {
+          "title": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.",
+          "link": "https://en.wikipedia.org/wiki/2026_Huining_earthquake",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Mistral 5 Nano and Flash",
+          "link": "https://mistral.ai/news/mistral-5/",
+          "source": "Hacker News · 951 points",
+          "score": 951,
+          "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models."
+        },
+        {
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "link": "https://news.ycombinator.com/item?id=50927980",
+          "source": "Hacker News 熱門 · 2435 points",
+          "score": 2435,
+          "summary": ""
+        },
+        {
+          "title": "openai/plugins",
+          "link": "https://github.com/openai/plugins",
+          "source": "GitHub Trending · 1,248 stars today",
+          "score": 1248,
+          "summary": "OpenAI Plugins"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 951,
+    "Hacker News 熱門": 2435,
+    "alphaXiv": 104,
+    "Hugging Face Papers": 260,
+    "GitHub Trending": 1248
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "傳輝達海外伺服器「只租不賣」每小時先收5美元再分帳",
+      "美商務部長稱黃樂很快被起訴　參院作證5大重點一次看",
+      "美國會通過法案　至少15年禁中國車進口、製造及銷售",
+      "美商務部長稱黃樂可能很快被起訴　司法部長反駁"
+    ],
+    "公視": [
+      "央行宣布明起升息半碼 終結自2024年以來「連10凍」",
+      "廈門翔安機場距金門僅10公里 民航局：已與中方達航管協議",
+      "林宸佑涉共諜案二度交保遭撤銷 橋院更裁羈押禁見"
+    ]
+  },
+  "watch_hits": {
+    "公民參與": 1,
+    "全球政治": 1,
+    "兩岸政治": 1,
+    "重大災難與事故": 1,
+    "疫情與公共衛生": 1,
+    "民生大事": 1,
+    "奧運": 2
+  },
+  "tracking": [],
+  "failures": [
+    "中選會行事曆"
+  ]
+}
