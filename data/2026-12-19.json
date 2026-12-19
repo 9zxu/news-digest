@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-19",
+  "generated": "2026-12-19T09:29:06+08:00",
+  "alerts": [],
+  "civic": [
+    {
+      "title": "中選會委員會議討論通過第11屆立法委員缺額補選投票日期及工作進行程序",
+      "link": "https://web.cec.gov.tw/central/article/66719",
+      "source": "中選會新聞稿"
+    }
+  ],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "輝達只租不賣防堵轉運 台廠與AI雲端業者影響一次看",
+          "link": "https://www.cna.com.tw/news/afe/202612190015.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "輝達（NVIDIA）推動「只租不賣」、「由售轉租」新商業模式以遏止晶片非法轉運。新模式內容、可否有效阻絕非法，以及對輝達財務營運結構、終端市場、台灣供應鏈、大型雲端服務業者（CSP）和新興雲端業者（Neocloud）有何影響，以下是整理一次看。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Claude Conjectures",
+          "link": "https://www.anthropic.com/conjectures",
+          "source": "Hacker News · 663 points",
+          "score": 663,
+          "summary": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them."
+        },
+        {
+          "title": "Bill C-22's passage is a generational mistake",
+          "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "source": "Hacker News 熱門 · 1619 points",
+          "score": 1619,
+          "summary": "Ottawa rejects key amendments, locks in mass surveillance and secret government orders that will cost Canadians dearly in the years ahead."
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 663,
+    "Hacker News 熱門": 1619,
+    "alphaXiv": 131,
+    "Hugging Face Papers": 102,
+    "GitHub Trending": 677
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "輝達只租不賣防堵轉運　台廠與AI雲端業者影響一次看",
+      "冷氣團南下晚間起明顯降溫　吳德榮：20至22日清晨探8度",
+      "早安世界》普發1萬先行動支案通過　總統：行政團隊做好準備",
+      "北海道地震規模7.2　日本呼籲未來1週警戒"
+    ],
+    "公視": [
+      "普發1萬先行動支二讀通過 賴清德：請行政團隊做好準備",
+      "中選會公布立委補選日期 明年3/13投票",
+      "蘇澳軍港「宜陽號」火警 1士官送醫搶救不治"
+    ]
+  },
+  "watch_hits": {
+    "大地震": 3,
+    "全球政治": 2,
+    "兩岸政治": 2,
+    "世足": 1
+  },
+  "tracking": [
+    {
+      "topic": "熱門",
+      "title": "早安世界》普發1萬先行動支案通過 總統：行政團隊做好準備",
+      "link": "https://www.cna.com.tw/news/ahel/202612195001.aspx",
+      "source": "中央社、公視"
+    },
+    {
+      "topic": "大地震",
+      "title": "北海道地震規模7.2 日本呼籲未來1週警戒",
+      "link": "https://www.cna.com.tw/news/aopl/202612180347.aspx",
+      "source": "中央社 國際"
+    },
+    {
+      "topic": "全球政治",
+      "title": "Arthur boys look to follow dad's footsteps to boxing summit",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c6n9007zy2gjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
+    }
+  ],
+  "failures": []
+}
