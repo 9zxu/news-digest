@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-21",
+  "generated": "2026-12-21T09:26:37+08:00",
+  "alerts": [
+    {
+      "title": "12/21 06:30 發布低溫特報",
+      "link": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612210630",
+      "source": "中央氣象署"
+    }
+  ],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡",
+          "link": "https://www.cna.com.tw/news/afe/202612210007.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "上週五美股連續第3天反彈，尤其費城半導體指數開低走高收紅，激勵台指期夜盤大漲842點，收39571點，站回39000點大關。法人看市場變數仍在，台股反彈接下來將面臨40000點等重要整數大關，震盪恐加劇。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Block Anthropic traffic from your websites",
+          "link": "https://github.com/LEXUGE/robotic",
+          "source": "Hacker News · 1388 points",
+          "score": 1388,
+          "summary": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub."
+        },
+        {
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "link": "https://news.ycombinator.com/item?id=50968353",
+          "source": "Hacker News 熱門 · 1829 points",
+          "score": 1829,
+          "summary": ""
+        },
+        {
+          "title": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q",
+          "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+          "source": "alphaXiv · 632 likes",
+          "score": 632,
+          "summary": "We prove that for every elliptic curve $E/\\mathbb{Q}$ the rank of $E(\\mathbb{Q})$ equals the order of vanishing of $L(E,s)$ at $1$. This establishes the rank equality in the Birch and Swinnerton–Dyer…"
+        },
+        {
+          "title": "google/GNM",
+          "link": "https://github.com/google/GNM",
+          "source": "GitHub Trending · 1,240 stars today",
+          "score": 1240,
+          "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 1388,
+    "Hacker News 熱門": 1829,
+    "alphaXiv": 632,
+    "GitHub Trending": 1240
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "美股連3紅、台指期夜盤漲842點　台股伺機挑戰4萬點關卡",
+      "南投名間清晨9.3度　吳德榮：耶誕節再轉冷",
+      "美國防授權法案參院受阻　恐65年來首度無法過關",
+      "早安世界》台股今年飆近5萬點後急殺　史上最大漲跌點紀錄接連改寫"
+    ],
+    "公視": [
+      "公務員下班、休假仍需處理公務 立院法制局建議修法保障離線權",
+      "陽明山設5條地下動物通道 鏡頭捕捉山羌低頭穿越畫面",
+      "黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 1,
+    "公民參與": 3,
+    "兩岸政治": 1,
+    "半導體與科技地緣政治": 1,
+    "重大災難與事故": 1
+  },
+  "tracking": [],
+  "failures": []
+}
