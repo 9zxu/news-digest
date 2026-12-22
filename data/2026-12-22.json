@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-22",
+  "generated": "2026-12-22T11:26:10+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "黃仁勳回鍋首受訪談國安角色 稱遵守出口管制只是第一步",
+          "link": "https://www.cna.com.tw/news/aopl/202612220038.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "輝達（Nvidia）執行長黃仁勳回鍋後首度接受專訪，表示輝達已轉型為全球仰賴的關鍵基礎設施公司，遵守法律與出口管制只是協助美國維護國家安全的第一步。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+        },
+        {
+          "title": "A coal mine explosion in West Bengal, India, leaves at least 50 people dead.",
+          "link": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Goodbye, Anthropic",
+          "link": "https://verne.sh/goodbye-anthropic/",
+          "source": "Hacker News · 1717 points",
+          "score": 1717,
+          "summary": "Since March of 2024 I've spent $5,945.90 and hundreds of hours with Claude. Today I'm canceling all of my subscriptions, exporting my data, and deleting the app."
+        },
+        {
+          "title": "Not a great way for paying back what you learned from others",
+          "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
+          "source": "Hacker News 熱門 · 1318 points",
+          "score": 1318,
+          "summary": ""
+        },
+        {
+          "title": "π1: Action-Native Pre-Training for Long-Horizon Reasoning and Dexterous Control",
+          "link": "https://www.alphaxiv.org/abs/2612.action-native-robot-reasoning-control",
+          "source": "alphaXiv · 153 likes",
+          "score": 153,
+          "summary": "We introduce π1, an action-native multi-modal model that unifies perception, embodied reasoning, and continuous action and video generation. Instead of starting from a pre-trained vision-language mode…"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 1717,
+    "Hacker News 熱門": 1318,
+    "alphaXiv": 153,
+    "GitHub Trending": 753
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "黃仁勳回鍋首受訪談國安角色　稱遵守出口管制只是第一步",
+      "輝達風波後美國會通過晶片出口管制法案　川普擬否決",
+      "病人自主權利法修正三讀　配偶親屬不得代撤回預立醫療決定",
+      "林信吾殺警案死刑二審改判無期　卓榮泰：制度有重新檢討必要"
+    ],
+    "公視": [
+      "林口長庚醫院嬰兒第一病房關閉 院方稱進行整合增醫療資源效益",
+      "林信吾殺警案二審改判無期 事件始末與判決理由一次看",
+      "240名遭囚甲米府荒島移民獲救 疑涉人口販運勒贖泰警追查"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 1,
+    "公民參與": 2,
+    "兩岸政治": 2,
+    "半導體與科技地緣政治": 4,
+    "重大災難與事故": 3,
+    "疫情與公共衛生": 1
+  },
+  "tracking": [
+    {
+      "topic": "熱門",
+      "title": "林信吾殺警案死刑二審改判無期 卓榮泰：制度有重新檢討必要",
+      "link": "https://www.cna.com.tw/news/aipl/202612220049.aspx",
+      "source": "中央社、公視"
+    },
+    {
+      "topic": "半導體與科技地緣政治",
+      "title": "輝達風波後美國會通過晶片出口管制法案 川普擬否決",
+      "link": "https://www.cna.com.tw/news/aopl/202612220028.aspx",
+      "source": "中央社 國際"
+    },
+    {
+      "topic": "重大災難與事故",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World"
+    }
+  ],
+  "failures": []
+}
