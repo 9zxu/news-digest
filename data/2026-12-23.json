@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-23",
+  "generated": "2026-12-23T10:42:11+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "普發現金1萬 張惇涵：明年1/20上網登記、1/26開始領取",
+          "link": "https://www.cna.com.tw/news/aipl/202612230034.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "行政院秘書長張惇涵今天表示，感謝立法院通過普發現金新台幣1萬元先予動支案，依照行政院規劃，偏鄉登記的部分1月8日就可以開始登記，全民可以在明年的1月20日上網預登記，預登記的國人可以在1月26日開始領取1萬元，農曆過年前就可以開始領取。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "Hacker News · 1684 points",
+          "score": 1684,
+          "summary": "Not cool Claude, I'm just trying to audit the security of my own website"
+        },
+        {
+          "title": "“I can't give you that tokenizer”",
+          "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "source": "Hacker News 熱門 · 2828 points",
+          "score": 2828,
+          "summary": "Shared via Claude, an AI assistant from Anthropic"
+        },
+        {
+          "title": "NVIDIA/NOCA",
+          "link": "https://github.com/NVIDIA/NOCA",
+          "source": "GitHub Trending · 2,518 stars today",
+          "score": 2518,
+          "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 1684,
+    "Hacker News 熱門": 2828,
+    "alphaXiv": 112,
+    "Hugging Face Papers": 151,
+    "GitHub Trending": 2518
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "普發現金1萬　張惇涵：明年1/20上網登記、1/26開始領取",
+      "台積電鳳凰城廠效應南擴　10家供應商布局1.5小時車程外",
+      "墨西哥擬轉嫁台廠AI晶片順差　經部：恐不符美原產地認定",
+      "回任後首受訪　黃仁勳︰輝達組臨時營運團隊防範突發危機"
+    ],
+    "公視": [
+      "《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤",
+      "在野黨批憲判8提高死刑門檻 府方：法務部執行程序嚴謹",
+      "超級聖嬰現象帶來極端降雨 南美各國頻傳洪災與土石流"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 1,
+    "颱風／颶風": 1,
+    "公民參與": 1,
+    "全球政治": 1,
+    "半導體與科技地緣政治": 3,
+    "重大災難與事故": 1
+  },
+  "tracking": [
+    {
+      "topic": "半導體與科技地緣政治",
+      "title": "紐時：伊朗無人機驚見輝達晶片 美國出口管制受考驗",
+      "link": "https://www.cna.com.tw/news/aopl/202612230028.aspx",
+      "source": "中央社 國際"
+    }
+  ],
+  "failures": []
+}
