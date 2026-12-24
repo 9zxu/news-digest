@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-24",
+  "generated": "2026-12-24T10:50:49+08:00",
+  "alerts": [],
+  "civic": [
+    {
+      "title": "公告就柯元傑先生所提「你是否同意應立法禁止含金屬材質繩索，並以彈簧續壓式裝置束綁動物肢體之捕捉工具（俗稱山豬吊）之使用、製造、販賣、陳列、持有及輸出入？」之全國性公民投票案舉行聽證",
+      "link": "https://web.cec.gov.tw/central/article/66767",
+      "source": "中選會公告"
+    }
+  ],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "中企大規模採購輝達禁售晶片 公開文件揭3年達5億美元",
+          "link": "https://www.cna.com.tw/news/aopl/202612240026.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "美國哥倫比亞廣播公司新聞網（CBS News）分析發現，中國企業在過去3年內簽訂總值5億美元的合約，採購未經許可禁售中國的輝達晶片，且在公開文件中揭露這些交易。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+        },
+        {
+          "title": "American actor and filmmaker Clint Eastwood dies at the age of 96.",
+          "link": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Tell HN: Claude is stopping my everything",
+          "link": "https://news.ycombinator.com/item?id=51019938",
+          "source": "Hacker News · 1586 points",
+          "score": 1586,
+          "summary": ""
+        },
+        {
+          "title": "Starship Caught",
+          "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+          "source": "Hacker News 熱門 · 1673 points",
+          "score": 1673,
+          "summary": "SpaceX made history with the first full recovery of an orbital rocket on Starship Flight 16, the last Starship launch of 2026."
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 1586,
+    "Hacker News 熱門": 1673,
+    "alphaXiv": 114,
+    "Hugging Face Papers": 201,
+    "GitHub Trending": 14
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "中企大規模採購輝達禁售晶片　公開文件揭3年達5億美元",
+      "川普改口澄清：魏哲家掌握全球近100%市場　晶片都來自台灣",
+      "吳德榮：明轉冷至28日清晨　竹苗平地探6度以下",
+      "顧立雄：後備軍人教召交通費實報實銷　目標116年實施"
+    ],
+    "公視": [
+      "抗議台南殺警案二審逃死 殉職警父親赴高分院遞陳情書",
+      "林姿妙2名兒子涉信大水泥弊案 分別以100萬、50萬交保",
+      "俄軍停火前空襲基輔 烏克蘭盼美援愛國者防空系統"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 6,
+    "公民參與": 1,
+    "疫情與公共衛生": 1
+  },
+  "tracking": [
+    {
+      "topic": "戰爭／衝突",
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World"
+    }
+  ],
+  "failures": []
+}
