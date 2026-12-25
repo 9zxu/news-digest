@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-25",
+  "generated": "2026-12-25T10:41:46+08:00",
+  "alerts": [
+    {
+      "title": "12/25 06:21 發布低溫特報",
+      "link": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612250621",
+      "source": "中央氣象署"
+    }
+  ],
+  "civic": [
+    {
+      "title": "公告就謝昊穎先生所提「你是否同意應修正《動物保護法》，禁止製造、販賣、陳列及輸出入，含金屬材質繩索，並以彈簧續壓式裝置束綁動物肢體之捕捉工具（俗稱山豬吊）？」之全國性公民投票案舉行聽證。",
+      "link": "https://web.cec.gov.tw/central/article/66775",
+      "source": "中選會公告"
+    }
+  ],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "涉信大水泥交易弊案 林姿妙遭羈押",
+          "link": "https://www.cna.com.tw/news/asoc/202612250027.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "宜蘭檢方偵辦信大水泥弊案，昨天傳喚前宜蘭縣長林姿妙到案說明，檢方認為，林姿妙涉犯貪污治罪條例罪嫌重大，有羈押原因及必要，向法院聲請羈押禁見。宜蘭地方法院今天上午准押禁見。（編輯：林恕暉）1151225"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "Hacker News · 1099 points",
+          "score": 1099,
+          "summary": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist."
+        },
+        {
+          "title": "Shellvetica",
+          "link": "https://eieio.games/shellvetica/",
+          "source": "Hacker News 熱門 · 1348 points",
+          "score": 1348,
+          "summary": "a portable operating system that runs inside a font"
+        },
+        {
+          "title": "INTELLECT-4: Technical Report",
+          "link": "https://www.alphaxiv.org/abs/2612.35428",
+          "source": "alphaXiv · 240 likes",
+          "score": 240,
+          "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTEL…"
+        },
+        {
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "source": "GitHub Trending · 1,251 stars today",
+          "score": 1251,
+          "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 1099,
+    "Hacker News 熱門": 1348,
+    "alphaXiv": 240,
+    "Hugging Face Papers": 100,
+    "GitHub Trending": 1251
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "涉信大水泥交易弊案　林姿妙遭羈押",
+      "吳德榮：各地越晚越冷　跨年元旦再迎強冷空氣",
+      "川普：很快會簽署晶片出口管制法案",
+      "行憲連假首日國道9路段易塞　高公局籲午後出發"
+    ],
+    "公視": [
+      "耶誕節戰火未停民眾點燈祈禱 烏軍許願戰爭早日結束",
+      "勞動部擬修法 開放重症家庭增聘第2外籍看護",
+      "南韓曹喜大彈劾案引發學運 抗爭訴求與各界反應一次看"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 7,
+    "公民參與": 3,
+    "全球政治": 2,
+    "兩岸政治": 2,
+    "半導體與科技地緣政治": 6
+  },
+  "tracking": [
+    {
+      "topic": "戰爭／衝突",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World"
+    },
+    {
+      "topic": "全球政治",
+      "title": "南韓執政黨推彈劾最高法院院長 民調顯示56%民眾反對",
+      "link": "https://news.pts.org.tw/article/841515",
+      "source": "公視新聞網"
+    },
+    {
+      "topic": "半導體與科技地緣政治",
+      "title": "川普稱將簽署晶片出口管制法案 強調美中關係良好",
+      "link": "https://www.cna.com.tw/news/aopl/202612250014.aspx",
+      "source": "中央社 國際"
+    }
+  ],
+  "failures": []
+}
