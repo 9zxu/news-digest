@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-27",
+  "generated": "2026-12-27T09:46:00+08:00",
+  "alerts": [
+    {
+      "title": "12/27 06:29 發布低溫特報",
+      "link": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612270629",
+      "source": "中央氣象署"
+    }
+  ],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "20縣市防10度低溫 吳德榮：明天白天起回溫",
+          "link": "https://www.cna.com.tw/news/ahel/202612270018.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "氣象署提醒今天除台東、澎湖外，其他各縣市仍要注意攝氏10度以下低溫。氣象專家吳德榮表示，明天白天起至30日逐日回溫，跨年夜大台北、宜花雲量增多，偶有局部短暫降雨。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+        },
+        {
+          "title": "Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot.",
+          "link": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "Hacker News · 780 points",
+          "score": 780,
+          "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index."
+        },
+        {
+          "title": "Freenet 1.0",
+          "link": "https://freenet.org/about/news/freenet-1-0/",
+          "source": "Hacker News 熱門 · 1381 points",
+          "score": 1381,
+          "summary": "Freenet 1.0 is out: a decentralized replacement for the World Wide Web, hosted collectively by the computers of its users."
+        },
+        {
+          "title": "Thysrael/Horizon",
+          "link": "https://github.com/Thysrael/Horizon",
+          "source": "GitHub Trending · 1,276 stars today",
+          "score": 1276,
+          "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 780,
+    "Hacker News 熱門": 1381,
+    "alphaXiv": 136,
+    "Hugging Face Papers": 181,
+    "GitHub Trending": 1276
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "20縣市防10度低溫　吳德榮：明天白天起回溫",
+      "台鐵新自強號柳營站出軌　上午9時恢復雙線雙向通車",
+      "美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
+      "台灣超越中國成美國第3大進口來源　近一年達9.7兆元"
+    ],
+    "公視": [
+      "宜蘭太平山降冰霰 下午2時起實施部分交管",
+      "盧秀燕證實獲AIT邀請訪美 啟動聽台灣之旅首赴基隆",
+      "2機車因垃圾車廚餘湯汁打滑 環保局坦承疏失、加強路面巡查"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 6,
+    "公民參與": 3,
+    "兩岸政治": 2
+  },
+  "tracking": [
+    {
+      "topic": "戰爭／衝突",
+      "title": "俄無人機闖波蘭空域 北約東翼遭入侵事件頻傳",
+      "link": "https://www.cna.com.tw/news/aopl/202612270014.aspx",
+      "source": "中央社 國際"
+    }
+  ],
+  "failures": []
+}
