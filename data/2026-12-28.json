@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-28T10:16:18+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
+          "link": "https://www.cna.com.tw/news/aipl/202612280023.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "中國對台灰色地帶侵擾不斷，日前進行「台灣島以東海域海上交通專項執法」，對航經的商貨輪廣播呼叫。美國國務院今天回覆中央社記者表示，反對中國在台灣以東海域所謂的「海上執法行動」，並批評，北京的行為是刻意脅迫與破壞穩定。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "link": "https://www.nippon.com/en/articles/-/58275",
+          "source": "Hacker News · 521 points",
+          "score": 521,
+          "summary": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI."
+        },
+        {
+          "title": "Tell HN: Everyone is building something and no one is using anything",
+          "link": "https://news.ycombinator.com/item?id=51061881",
+          "source": "Hacker News 熱門 · 1830 points",
+          "score": 1830,
+          "summary": ""
+        },
+        {
+          "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+          "link": "https://www.alphaxiv.org/abs/2612.41432",
+          "source": "alphaXiv · 179 likes",
+          "score": 179,
+          "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc…"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 521,
+    "Hacker News 熱門": 1830,
+    "alphaXiv": 179,
+    "GitHub Trending": 770
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
+      "川普不簽署也不否決　AI晶片管制法案仍將於1/2生效",
+      "新竹關西清晨7度　吳德榮：今至30日逐漸回溫",
+      "川普改口拒簽晶片管制法案　稱傷美中關係與美農民"
+    ],
+    "公視": [
+      "台鐵新自強號出軌事件初步勘驗 運安會：軌道上有異物拖行痕跡",
+      "黎巴嫩真主黨參謀長遭擊斃 支持者送行誓言抵抗以色列",
+      "澎湖發現疑中製水下無人載具 海巡署：將送回台北鑑定"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 2,
+    "公民參與": 6,
+    "兩岸政治": 2
+  },
+  "tracking": [
+    {
+      "topic": "公民參與",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World"
+    }
+  ],
+  "failures": []
+}
