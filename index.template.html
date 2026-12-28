@@ -6,10 +6,9 @@
 <title>{{title}}</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>">
 <link rel="alternate" type="application/atom+xml" href="digest.xml" title="{{title}}">
-<!-- Noto Serif TC has no 400 on purpose: normal text then falls to 500, which matches the color of Spectral 400 -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Spectral:ital,wght@0,400;0,600;1,400;1,600&display=swap">
+<!-- Maple Mono CN (same as Ghostty), split into ~228 unicode-range chunks: only the characters on the page get downloaded -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/maple-mono-cn@2.0.0/dist/MapleMono-CN-Regular/result.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/maple-mono-cn@2.0.0/dist/MapleMono-CN-Bold/result.css">
 <script>
   // Same theme handling as 9zxu.github.io; same origin, so the saved choice is shared.
   (function () {
@@ -38,7 +37,7 @@
     --color-link-hover: var(--ef-green);
   }
 
-  /* Send emoji ranges to the system emoji font first. */
+  /* Maple Mono has its own glyphs for flag letters, which turns 🇹🇼 into "TW"; send emoji ranges to the system emoji font first. */
   @font-face {
     font-family: "Emoji";
     src: local("Apple Color Emoji"), local("Segoe UI Emoji"), local("Noto Color Emoji");
@@ -48,8 +47,8 @@
   html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0; background: var(--color-bg); color: var(--color-text);
-    font-family: "Emoji", Spectral, "Noto Serif TC", "Songti TC", serif;
-    font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased;
+    font-family: "Emoji", "Maple Mono CN", ui-monospace, Menlo, monospace;
+    font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased;
   }
   a { color: var(--color-text); text-decoration: none; transition: background-color .15s ease, color .15s ease; }
   a:hover { color: var(--color-link-hover); text-decoration: underline; }
