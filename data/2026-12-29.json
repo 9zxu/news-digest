@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T12:19:19+08:00",
+  "alerts": [],
+  "civic": [
+    {
+      "title": "公告第11屆立法委員缺額補選之投票日期、投票起止時間、選舉區、應選出名額及競選經費最高金額等事項",
+      "link": "https://web.cec.gov.tw/central/article/66795",
+      "source": "中選會公告"
+    }
+  ],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "113年癌症時鐘撥快1秒 肺癌蟬聯榜首、攝護腺癌發生率超越肝癌",
+          "link": "https://www.cna.com.tw/news/ahel/202612290068.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "根據最新癌症登記，113年10大癌症肺癌蟬聯榜首、大腸癌居次，攝護腺癌新發生人數超越肝癌；癌症時鐘快轉1秒，每3分47秒就有1人罹癌，全癌標準化發生率近3年首度出現下降。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+        },
+        {
+          "title": "The United States launches airstrikes against targets in Havana, Cuba.",
+          "link": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News · 2965 points",
+          "score": 2965,
+          "summary": ""
+        },
+        {
+          "title": "I'm Exhausted",
+          "link": "https://news.ycombinator.com/item?id=51083345",
+          "source": "Hacker News 熱門 · 2023 points",
+          "score": 2023,
+          "summary": ""
+        },
+        {
+          "title": "Neural Network of Transformers",
+          "link": "https://www.alphaxiv.org/abs/2612.nnt",
+          "source": "alphaXiv · 216 likes",
+          "score": 216,
+          "summary": "Transformers often fail to handle inputs longer than those seen in training, an ability called length generalisation. Looped Transformers improve this ability by reusing one block on a state carrying…"
+        },
+        {
+          "title": "0x0funky/agent-sprite-forge",
+          "link": "https://github.com/0x0funky/agent-sprite-forge",
+          "source": "GitHub Trending · 1,492 stars today",
+          "score": 1492,
+          "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 2965,
+    "Hacker News 熱門": 2023,
+    "alphaXiv": 216,
+    "GitHub Trending": 1492
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "113年癌症時鐘撥快1秒　肺癌蟬聯榜首、攝護腺癌發生率超越肝癌",
+      "分析：川普空襲古巴　與國會攤牌在即恐開啟權鬥",
+      "美襲古巴川普稱因應直接威脅　法律爭議解析一次看",
+      "美襲古巴不只為無人機　美媒曝背後藏美中俄三方角力"
+    ],
+    "公視": [
+      "癌症時鐘快轉1秒「每3分47秒1人罹癌」 肺癌發生率連4年居首",
+      "一週5科技廠發生資安事件 數發部：各事件是否相關待調查",
+      "2027租金補貼元旦起開放申請 須承租合法房屋、最小面積2坪"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 8,
+    "公民參與": 2,
+    "兩岸政治": 1,
+    "重大災難與事故": 1,
+    "奧運": 1
+  },
+  "tracking": [
+    {
+      "topic": "戰爭／衝突",
+      "title": "美軍空襲古巴 菲律賓表關切籲遵守國際法",
+      "link": "https://www.cna.com.tw/news/aopl/202612290044.aspx",
+      "source": "中央社 國際"
+    }
+  ],
+  "failures": []
+}
