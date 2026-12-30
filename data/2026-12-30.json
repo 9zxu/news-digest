@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-30",
+  "generated": "2026-12-30T10:53:08+08:00",
+  "alerts": [],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "專訪／金映玉：美國會一再展現對台支持 台灣不需擔心政策改變",
+          "link": "https://www.cna.com.tw/news/aipl/202612300035.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "美國總統川普近日發言引起關注，美國聯邦眾議員金映玉接受中央社專訪時表示，美國國會一再展現對台支持，這些才是實際作為，勝過任何空談。「台灣不需擔心美國對台政策改變，因為它不會改變」。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+        },
+        {
+          "title": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.",
+          "link": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Check if Claude Desktop's hidden device check ran on your computer",
+          "link": "https://github.com/LayoutXML/Umber-Finch-check",
+          "source": "Hacker News · 1128 points",
+          "score": 1128,
+          "summary": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check"
+        },
+        {
+          "title": "Time to DeClaude",
+          "link": "https://de-claude.net/",
+          "source": "Hacker News 熱門 · 2026 points",
+          "score": 2026,
+          "summary": "Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel."
+        },
+        {
+          "title": "thisnick/agent-wechat",
+          "link": "https://github.com/thisnick/agent-wechat",
+          "source": "GitHub Trending · 1,877 stars today",
+          "score": 1877,
+          "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 1128,
+    "Hacker News 熱門": 2026,
+    "alphaXiv": 146,
+    "Hugging Face Papers": 97,
+    "GitHub Trending": 1877
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "專訪／金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
+      "美國防部「中國軍力報告」：中國未改變可能對台動武方針",
+      "空軍證實2架駐美F-16戰機地面碰撞　機體受損人員均安",
+      "美空襲古巴引發國際譴責　英法罕見與華府立場分歧"
+    ],
+    "公視": [
+      "我駐美F-16戰機地面相撞 空軍司令部：人員均安",
+      "聯合國秘書長批評動武違反憲章 多國質疑美空襲古巴正當性",
+      "涉收醫材回扣不法獲利665萬 台中榮總副主任等5人遭起訴"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 9,
+    "重大災難與事故": 1,
+    "疫情與公共衛生": 1
+  },
+  "tracking": [
+    {
+      "topic": "熱門",
+      "title": "空軍證實2架駐美F-16戰機地面碰撞 機體受損人員均安",
+      "link": "https://www.cna.com.tw/news/aipl/202612300021.aspx",
+      "source": "中央社、公視"
+    },
+    {
+      "topic": "戰爭／衝突",
+      "title": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
+      "link": "https://www.cna.com.tw/news/aopl/202612300037.aspx",
+      "source": "中央社 國際"
+    }
+  ],
+  "failures": []
+}
