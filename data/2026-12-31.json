@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-31",
+  "generated": "2026-12-31T10:53:59+08:00",
+  "alerts": [
+    {
+      "title": "12/31 10:41 發布低溫特報",
+      "link": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612311041",
+      "source": "中央氣象署"
+    }
+  ],
+  "civic": [
+    {
+      "title": "公告第11屆立法委員缺額補選候選人登記期間、地點、應備具之表件及應繳納之保證金數額等事項",
+      "link": "https://web.cec.gov.tw/central/article/66840",
+      "source": "中選會公告"
+    }
+  ],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "台股2026封關日早盤下跌逾500點 台積電走疲",
+          "link": "https://www.cna.com.tw/news/afe/202612310029.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "美國聯準會（Fed）會議紀錄出爐，官員態度偏鷹，美股4大指數全面收黑，拖累台股今天早盤最多下跌逾500點，來到38490點附近。至9時5分，加權指數下跌506.23點，至38569.68點。代表中小型股票的櫃買指數也開低。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+        },
+        {
+          "title": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 115 people dead.",
+          "link": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+          "source": "Hacker News · 1374 points",
+          "score": 1374,
+          "summary": ""
+        },
+        {
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "source": "Hacker News 熱門 · 1399 points",
+          "score": 1399,
+          "summary": "Any user on most Linux systems could pick the character set su uses for errors. It led to root (CVE-2026-136270). glibc fixed it on December 8, 2026."
+        },
+        {
+          "title": "cursor/plugins",
+          "link": "https://github.com/cursor/plugins",
+          "source": "GitHub Trending · 2,574 stars today",
+          "score": 2574,
+          "summary": "Cursor plugin specification and official plugins"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 1374,
+    "Hacker News 熱門": 1399,
+    "alphaXiv": 120,
+    "Hugging Face Papers": 199,
+    "GitHub Trending": 2574
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "台股2026封關日早盤下跌逾500點　台積電走疲",
+      "川普召開內閣級會議　研議再對伊朗大規模動武",
+      "微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
+      "民眾提案兩蔣遺體火化安葬　內政部：將與國防部會商"
+    ],
+    "公視": [
+      "高鐵春節實施指定車次自由座 時間限初四初五「採配量預購」",
+      "基隆公辦民營天外天焚化廠 擬明年調漲處理費20%",
+      "MyData平台估45萬戶個資遭駭 如何查詢自身資料是否外洩？"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 4,
+    "公民參與": 1,
+    "兩岸政治": 2,
+    "重大災難與事故": 1,
+    "奧運": 1
+  },
+  "tracking": [
+    {
+      "topic": "戰爭／衝突",
+      "title": "美空襲古巴前獲無人機情資 傳為政權內部異議者提供",
+      "link": "https://www.cna.com.tw/news/aopl/202612310010.aspx",
+      "source": "中央社 國際"
+    }
+  ],
+  "failures": []
+}
