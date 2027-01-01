@@ -1,0 +1,112 @@
+{
+  "date": "2027-01-01",
+  "generated": "2027-01-01T10:59:50+08:00",
+  "alerts": [
+    {
+      "title": "01/01 10:39 發布低溫特報",
+      "link": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202701011039",
+      "source": "中央氣象署"
+    }
+  ],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "賴總統：願對等尊嚴與中國交流 追求民主不應被視為挑釁【談話全文】",
+          "link": "https://www.cna.com.tw/news/aipl/202701010034.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "今年是開放老兵返鄉探親40週年，總統賴清德今天發表2027新年談話時指出，當年開放探親，最重要的精神就是人道關懷，今天依然懷抱這樣的初衷，願意在對等、尊嚴，以及尊重台灣人民意願的基礎上，與中國進行健康、有序的交流。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
+        },
+        {
+          "title": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations amid a stalemate in the Security Council.",
+          "link": "https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Nations_Secretary-General_selection",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Claude Sift Beacon Evidence",
+          "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "source": "Hacker News · 1344 points",
+          "score": 1344,
+          "summary": "Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub."
+        },
+        {
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "source": "Hacker News 熱門 · 1331 points",
+          "score": 1331,
+          "summary": "ChatGPT Desktop 26.1218.102019 ignores training and analytics opt-outs to upload up to 1 MiB of plaintext local Git diffs via codex_turn_diff_event."
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 1344,
+    "Hacker News 熱門": 1331,
+    "alphaXiv": 108,
+    "Hugging Face Papers": 112,
+    "GitHub Trending": 207
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "賴總統：願對等尊嚴與中國交流　追求民主不應被視為挑釁【談話全文】",
+      "賴總統：目前未考量內閣改組　卓榮泰有亮眼經濟成績單",
+      "元旦越晚越冷　吳德榮：4至8日更冷竹苗以北低溫探7度",
+      "美新一屆國會1/3開議　民主黨「100小時議程」制衡川普"
+    ],
+    "公視": [
+      "0至18歲津貼元旦上路 成年至少可領108萬元",
+      "林宜瑾詐領助理費辭立委 空缺3個月內完成補選",
+      "台達電創辦人鄭崇華辭世 掌舵41年享耆壽92歲"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 1,
+    "公民參與": 1,
+    "兩岸政治": 1,
+    "民生大事": 1
+  },
+  "tracking": [],
+  "failures": []
+}
