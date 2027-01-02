@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-02",
+  "generated": "2027-01-02T10:48:02+08:00",
+  "alerts": [
+    {
+      "title": "01/02 06:29 發布低溫特報",
+      "link": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202701020629",
+      "source": "中央氣象署"
+    }
+  ],
+  "civic": [],
+  "headlines": [
+    {
+      "key": "taiwan",
+      "name": "🇹🇼 台灣",
+      "each": false,
+      "articles": [
+        {
+          "title": "府證實副總統蕭美琴海外訪問 下午茶敘將對外說明",
+          "link": "https://www.cna.com.tw/news/aipl/202701020033.aspx",
+          "source": "中央社",
+          "score": null,
+          "summary": "副總統蕭美琴昨天缺席元旦升旗典禮，引發外界關注，傳出蕭副總統是前往奧地利進行文化外交，並於今天凌晨返台；總統府發言人郭雅慧上午面對詢問時指出，有關副總統海外訪問事宜，相關訊息將於下午媒體茶會向外界說明。"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "name": "🌍 World",
+      "each": true,
+      "articles": [
+        {
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "score": null,
+          "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+        },
+        {
+          "title": "An avalanche buries several villages in Gurez, Indian-administered Kashmir, killing at least 72 people.",
+          "link": "https://en.wikipedia.org/wiki/2026_Gurez_avalanche",
+          "source": "Wikipedia",
+          "score": null,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "key": "developer",
+      "name": "💻 Developer",
+      "each": true,
+      "articles": [
+        {
+          "title": "Ask HN: Good alternatives to Claude?",
+          "link": "https://news.ycombinator.com/item?id=51139409",
+          "source": "Hacker News · 536 points",
+          "score": 536,
+          "summary": ""
+        },
+        {
+          "title": "Grok 5",
+          "link": "https://spacexsi.com/news/grok-5",
+          "source": "Hacker News 熱門 · 1207 points",
+          "score": 1207,
+          "summary": "Our new frontier model for coding and knowledge work."
+        },
+        {
+          "title": "physicsdolphin/nv-uefi-unlocker",
+          "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+          "source": "GitHub Trending · 1,564 stars today",
+          "score": 1564,
+          "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-…"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "Hacker News": 536,
+    "Hacker News 熱門": 1207,
+    "alphaXiv": 120,
+    "Hugging Face Papers": 119,
+    "GitHub Trending": 1564
+  },
+  "hot": [
+    {
+      "name": "伊朗戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E6%9C%97%E6%88%B0%E7%88%AD_%282026%E5%B9%B4%29"
+    },
+    {
+      "name": "俄烏戰爭",
+      "link": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD_%282022%E5%B9%B4%E8%87%B3%E4%BB%8A%29"
+    },
+    {
+      "name": "2026年也門攻勢",
+      "link": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%9F%E9%96%80%E6%94%BB%E5%8B%A2"
+    }
+  ],
+  "front_pages": {
+    "中央社": [
+      "府證實副總統蕭美琴海外訪問　下午茶敘將對外說明",
+      "強烈大陸冷氣團今明探8度　吳德榮：下週冷空氣更強",
+      "美眾院候任議長籲暫停先進AI模型開發　直到安全獲保障",
+      "川普控伊朗策劃暗殺美官員　民主黨將推立法終結戰爭"
+    ],
+    "公視": [
+      "賴總統首公開表態 符合死刑判決要件就會依法執行",
+      "元旦假期各地寒冷 明清晨北部低溫恐探10℃以下",
+      "禁廚餘養豬首日稽查 37場查獲3場違規"
+    ]
+  },
+  "watch_hits": {
+    "戰爭／衝突": 5,
+    "公民參與": 1,
+    "兩岸政治": 2,
+    "重大災難與事故": 2
+  },
+  "tracking": [
+    {
+      "topic": "戰爭／衝突",
+      "title": "美以再度空襲伊朗 全球經濟不確定因素提高",
+      "link": "https://www.cna.com.tw/news/aopl/202701020026.aspx",
+      "source": "中央社 國際"
+    },
+    {
+      "topic": "重大災難與事故",
+      "title": "德黑蘭等多地傳爆炸 美媒：美國以色列再襲伊朗",
+      "link": "https://www.cna.com.tw/news/aopl/202701020015.aspx",
+      "source": "中央社 國際"
+    }
+  ],
+  "failures": []
+}
